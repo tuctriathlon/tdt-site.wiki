@@ -1,4 +1,9 @@
 Site du TDT
 
-Documentation technique
-Mettre a jour le contenu du site
+Documentation du site du (Triathlon de Toulouse)[https://www.triathlondetoulouse.com)
+
+* Mettre a jour le contenu du site
+  * Courses
+* Deploiement
+* Contribuer au projet
+
