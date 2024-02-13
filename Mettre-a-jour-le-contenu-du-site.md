@@ -17,3 +17,10 @@ Le contenu est organisé en différentes tables:
 - Résultats (Résultats des années précédentes)
 
 Pour plus de detail voir la page dédiée de la documentation
+
+# A mettre a jour a chaque édtion
+- Logo TdT avec la date
+- Metadonnées
+  - Description (Date et courses)
+- Courses
+- Partenaires
